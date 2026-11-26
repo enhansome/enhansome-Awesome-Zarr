@@ -120,7 +120,7 @@
                 "open_issues": 22,
                 "owner": "xpublish-community",
                 "repo": "xpublish",
-                "stars": 210,
+                "stars": 211,
                 "topics": [
                   "fast-api",
                   "rest-api",
@@ -162,7 +162,7 @@
                 "id": 453147629,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T18:57:27Z",
+                "last_commit": "2026-11-25T21:31:26Z",
                 "open_issues": 81,
                 "owner": "rapidsai",
                 "repo": "kvikio",
@@ -586,11 +586,11 @@
                     "id": 59798355,
                     "language": "TypeScript",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-24T21:07:09Z",
-                    "open_issues": 240,
+                    "last_commit": "2026-11-25T10:55:25Z",
+                    "open_issues": 239,
                     "owner": "google",
                     "repo": "neuroglancer",
-                    "stars": 1588,
+                    "stars": 1589,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:34.663Z"
@@ -856,7 +856,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T01:13:18.769Z",
+    "last_updated": "2026-11-26T00:48:23.225Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎀 Awesome Zarr resources",
