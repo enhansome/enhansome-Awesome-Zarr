@@ -162,11 +162,11 @@
                 "id": 453147629,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:31:26Z",
-                "open_issues": 82,
+                "last_commit": "2026-11-27T13:54:40Z",
+                "open_issues": 83,
                 "owner": "rapidsai",
                 "repo": "kvikio",
-                "stars": 285,
+                "stars": 286,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:49:34.663Z"
@@ -590,7 +590,7 @@
                     "open_issues": 240,
                     "owner": "google",
                     "repo": "neuroglancer",
-                    "stars": 1589,
+                    "stars": 1590,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:34.663Z"
@@ -811,8 +811,8 @@
                 "id": 90879565,
                 "language": "JavaScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T15:09:43Z",
-                "open_issues": 54,
+                "last_commit": "2026-11-27T22:05:41Z",
+                "open_issues": 53,
                 "owner": "radiantearth",
                 "repo": "stac-spec",
                 "stars": 943,
@@ -856,7 +856,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T00:54:53.171Z",
+    "last_updated": "2026-11-28T00:19:44.446Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎀 Awesome Zarr resources",
