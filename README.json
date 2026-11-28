@@ -162,11 +162,11 @@
                 "id": 453147629,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T13:54:40Z",
+                "last_commit": "2026-11-28T21:29:42Z",
                 "open_issues": 83,
                 "owner": "rapidsai",
                 "repo": "kvikio",
-                "stars": 286,
+                "stars": 285,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:49:34.663Z"
@@ -654,7 +654,7 @@
                     "language": "Java",
                     "license": "BSD-2-Clause",
                     "last_commit": "2026-11-18T20:06:20Z",
-                    "open_issues": 31,
+                    "open_issues": 32,
                     "owner": "saalfeldlab",
                     "repo": "n5",
                     "stars": 214,
@@ -815,7 +815,7 @@
                 "open_issues": 53,
                 "owner": "radiantearth",
                 "repo": "stac-spec",
-                "stars": 943,
+                "stars": 944,
                 "topics": [
                   "earth-observation",
                   "earth-observation-catalogue",
@@ -856,7 +856,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:19:44.446Z",
+    "last_updated": "2026-11-28T22:39:12.177Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎀 Awesome Zarr resources",
