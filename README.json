@@ -162,8 +162,8 @@
                 "id": 453147629,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T21:29:42Z",
-                "open_issues": 83,
+                "last_commit": "2026-11-29T17:32:40Z",
+                "open_issues": 82,
                 "owner": "rapidsai",
                 "repo": "kvikio",
                 "stars": 285,
@@ -590,7 +590,7 @@
                     "open_issues": 240,
                     "owner": "google",
                     "repo": "neuroglancer",
-                    "stars": 1590,
+                    "stars": 1592,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:34.663Z"
@@ -856,7 +856,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:39:12.177Z",
+    "last_updated": "2026-11-29T22:57:40.018Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎀 Awesome Zarr resources",
